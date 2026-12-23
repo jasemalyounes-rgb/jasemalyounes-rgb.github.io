@@ -12,7 +12,7 @@
       teaser: 'Questions? Ask my assistant', placeholder: 'Ask about projects, skills, hiring…',
       send: 'Send', open: 'Open chat', close: 'Close chat',
       chips: ['What has Jasem built?', 'Is he available for freelance?', 'Tell me about his Odoo work', 'How can I contact him?'],
-      error: "Sorry, I can't reach the assistant right now. You can email jasemalyounes@gmail.com or message +1 (931) 623-7215 on WhatsApp.",
+      error: "Sorry, I can't reach the assistant right now. You can email jasemalyounes@gmail.com or message +963 960 077 222 on WhatsApp.",
       note: 'AI answers can be imperfect — confirm details with Jasem.'
     },
     ar: {
@@ -21,7 +21,7 @@
       teaser: 'لديك سؤال؟ اسأل مساعدي', placeholder: 'اسأل عن المشاريع أو المهارات أو التوظيف…',
       send: 'إرسال', open: 'فتح المحادثة', close: 'إغلاق المحادثة',
       chips: ['ما المشاريع التي بناها جاسم؟', 'هل هو متاح للعمل الحر؟', 'حدثني عن خبرته في Odoo', 'كيف أتواصل معه؟'],
-      error: 'عذرًا، لا يمكن الوصول إلى المساعد حاليًا. يمكنك مراسلة jasemalyounes@gmail.com أو التواصل عبر واتساب على ‎+1 (931) 623-7215.',
+      error: 'عذرًا، لا يمكن الوصول إلى المساعد حاليًا. يمكنك مراسلة jasemalyounes@gmail.com أو التواصل عبر واتساب على ‎+963 960 077 222.',
       note: 'قد تكون إجابات الذكاء الاصطناعي غير دقيقة — تأكد من التفاصيل مع جاسم.'
     }
   };

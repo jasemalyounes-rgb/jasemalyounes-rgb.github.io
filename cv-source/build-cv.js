@@ -189,7 +189,7 @@ body+=P(tx(C.name,{b:true,sz:T.name,color:INK,space:'20'}),{jc:'center',after:20
 body+=P(C.roleBits.map(([d,t])=>run(t,{dir:d,sz:T.role,color:MUTED})).join(''),{jc:'center',after:40});
 const sep=run('  •  ',{dir:RTL_DOC?'ar':'en',sz:T.contact,color:MUTED});
 body+=P(tx(C.loc,{sz:T.contact,color:BODY})+sep+
-        en('+1 (931) 623-7215',{sz:T.contact,color:BODY})+sep+
+        en('+963 960 077 222',{sz:T.contact,color:BODY})+sep+
         en('jasemalyounes@gmail.com',{sz:T.contact,color:BODY})+sep+
         en('github.com/jasemalyounes-rgb',{sz:T.contact,color:BODY}),
         {jc:'center',after:120});
